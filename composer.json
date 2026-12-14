@@ -11,7 +11,7 @@
 		}
 	],
 	"require": {
-		"php": ">=5.4",
+		"php": ">=5.5",
 		"mk-j/php_xlsxwriter": "0.39",
 		"components/jquery": "3.6.0",
 		"components/jqueryui": "1.12.1"
